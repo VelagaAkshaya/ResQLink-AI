@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/resqlink.db
+frontend/node_modules/
+frontend/dist/
+*.log
+
